@@ -10,3 +10,7 @@ Copie isolée de préparation du site ZEDH et de ses ressources visuelles.
 
 ## Publication
 Cette branche est une copie de travail. Avant publication, corriger l'URL canonique, les liens légaux et les chemins de navigation, puis vérifier chaque image sur le site.
+
+
+## État du transfert
+Les 33 fichiers WebP et les 5 ressources SVG présents dans la branche source `projet-zedh` ont été copiés dans ce dépôt. Les quatre originaux PNG numérotés 34 à 37 restent à transférer ; ils sont conservés dans le dépôt source. La galerie publique reste volontairement en attente tant que la correspondance exacte des 37 œuvres sélectionnées avec les fichiers originaux n’est pas validée.
